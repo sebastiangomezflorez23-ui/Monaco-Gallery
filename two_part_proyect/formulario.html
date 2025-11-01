@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario - Monaco Galley</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+    <nav>
+        <h1 class="logo">Monaco Galley</h1>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul id="nav-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html">Productos</a></li>
+            <li><a href="zapatos.html">Zapatos</a></li>
+            <li><a href="camisas.html">Camisas</a></li>
+            <li><a href="gorras.html">Gorras</a></li>
+            <li><a href="index.html">Categorías</a></li>
+            <li><a href="index.html">Nosotros</a></li>
+            <li><a href="index.html">Contacto</a></li>
+            <li><a href="intellij.html">intelliJ</a></li>
+            <li><a href="sql.html">SQL</a></li>
+            <li><a href="formulario.html">Usuario</a></li>
+        </ul>
+    </nav>
+
+    <main class="formulario">
+        <div class="container">
+            <h1>Perfil de Cliente</h1>
+            <p class="subtitulo">Gracias por vuestro soporte a nuestro negocio.</p>
+            <hr>
+
+            <form>
+                <div class="fila">
+                    <div class="campo">
+                        <label>Nombre</label>
+                        <input type="text" placeholder="Nombre" required>
+                    </div>
+                    <div class="campo">
+                        <label>Apellido</label>
+                        <input type="text" placeholder="Apellido" required>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Email</label>
+                        <input type="email" placeholder="ejemplo@ejemplo.com" required>
+                    </div>
+                    <div class="campo">
+                        <label>Número de Teléfono</label>
+                        <input type="tel" placeholder="000 00 00">
+                    </div>
+                </div>
+
+                <div class="intereses">
+                    <p><strong>¿Sobre qué estás interesado en ver más?</strong></p>
+                    <label>
+                        <input type="checkbox"> Camisas
+                    </label>
+                    <label>
+                        <input type="checkbox"> Zapatos
+                    </label>
+                    <label>
+                        <input type="checkbox"> Gorras
+                    </label>
+                    <label>
+                        <input type="checkbox" required> Acepto términos y condiciones
+                    </label>
+                </div>
+
+                <div class="logo-section">
+                    <h2>MONACO GALLERY</h2>
+                    <p>ROPA</p>
+                </div>
+
+                <div class="acuerdo">
+                    <p><strong>¿Estás de acuerdo?</strong></p>
+                    <label>
+                        <input type="checkbox"> Estaría interesado/a en aprender sobre vuestras tiendas asociadas y descuentos.
+                    </label>
+                </div>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Moda Elegante</h3>
+                <p>Tu tienda de confianza para encontrar la ropa perfecta.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="#">Categorías</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Categorías</h4>
+                <ul>
+                    <li><a href="#">Ropa Formal</a></li>
+                    <li><a href="#">Casual</a></li>
+                    <li><a href="#">Deportiva</a></li>
+                    <li><a href="#">Calzado</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-buttons">
+                    <a href="#" class="social-btn">Facebook</a>
+                    <a href="#" class="social-btn">Instagram</a>
+                    <a href="#" class="social-btn">Twitter</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024 Moda Elegante. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('active');
+        }
+
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('#nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav-menu').classList.remove('active');
+            });
+        });
+
+        // Cerrar menú al hacer clic fuera
+        document.addEventListener('click', (e) => {
+            const menu = document.getElementById('nav-menu');
+            const toggle = document.querySelector('.menu-toggle');
+            if (!menu.contains(e.target) && !toggle.contains(e.target)) {
+                menu.classList.remove('active');
+            }
+        });
+
+        // Prevenir envío del formulario (demo)
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Formulario enviado correctamente! (Demo)');
+        });
+    </script>
+</body>
+</html>

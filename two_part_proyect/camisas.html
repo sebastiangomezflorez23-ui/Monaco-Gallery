@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Camisas - Monaco Galley</title>
+    <link rel="stylesheet" href="camisas.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Monaco Galley</h1>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav class="nav" id="nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html">Productos</a></li>
+                    <li><a href="zapatos.html">Zapatos</a></li>
+                    <li><a href="camisas.html">Camisas</a></li>
+                    <li><a href="gorras.html">Gorras</a></li>
+                    <li><a href="index.html">Categorías</a></li>
+                    <li><a href="index.html">Nosotros</a></li>
+                    <li><a href="index.html">Contacto</a></li>
+                    <li><a href="intellij.html">intelliJ</a></li>
+                    <li><a href="sql.html">SQL</a></li>
+                    <li><a href="formulario.html">Usuario</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="title">Catálogo de Camisas</h1>
+
+        <section class="products-list">
+            <div class="product">
+                <img src="images/cam1.webp" alt="HELLSTAR T-SHIRT MADE IN FROM HEAVEN">
+                <p>HELLSTAR T-SHIRT MADE IN FROM HEAVEN</p>
+                <span>$119,99</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam2.webp" alt="HELLSTAR RÉCORDS T-SHIRT WORLD TOUR">
+                <p>HELLSTAR RÉCORDS T-SHIRT WORLD TOUR</p>
+                <span>$119,99</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam3.webp" alt="HELLSTAR ROCKSTAR T-SHIRT">
+                <p>HELLSTAR ROCKSTAR T-SHIRT</p>
+                <span>$119,99</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam4.webp" alt="HELLSTAR SKELETON T-SHIRT">
+                <p>HELLSTAR SKELETON T-SHIRT</p>
+                <span>$80.00</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam5.webp" alt="HELLSTAR FULL MOON T-SHIRT">
+                <p>HELLSTAR FULL MOON T-SHIRT</p>
+                <span>$85.00</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam6.webp" alt="HELLSTAR WELCOME TO MY PARADISE">
+                <p>HELLSTAR WELCOME TO MY PARADISE</p>
+                <span>$90.00</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam7.webp" alt="HELLSTAR FUTURA WHITE T-SHIRT TEE-BLACK">
+                <p>HELLSTAR FUTURA WHITE T-SHIRT TEE-BLACK</p>
+                <span>$95.00</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam8.webp" alt="HELLSTAR FUTURA GREEN T-SHIRT TEE-BLACK">
+                <p>HELLSTAR FUTURA GREEN T-SHIRT TEE-BLACK</p>
+                <span>$100.00</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam9.webp" alt="HELLSTAR WAR READY T-SHIRT TEE BLACK">
+                <p>HELLSTAR WAR READY T-SHIRT TEE BLACK</p>
+                <span>$105.00</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam10.webp" alt="HELLSTAR T-SHIRT">
+                <p>HELLSTAR T-SHIRT</p>
+                <span>$110.00</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam11.webp" alt="HELLSTAR T-SHIRT">
+                <p>HELLSTAR T-SHIRT</p>
+                <span>$110.00</span>
+            </div>
+
+            <div class="product">
+                <img src="images/cam10.webp" alt="HELLSTAR T-SHIRT">
+                <p>HELLSTAR T-SHIRT</p>
+                <span>$110.00</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Moda Elegante</h3>
+                <p>Tu tienda de confianza para encontrar la ropa perfecta.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="#">Categorías</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Categorías</h4>
+                <ul>
+                    <li><a href="#">Ropa Formal</a></li>
+                    <li><a href="#">Casual</a></li>
+                    <li><a href="#">Deportiva</a></li>
+                    <li><a href="#">Calzado</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-buttons">
+                    <a href="#" class="social-btn">Facebook</a>
+                    <a href="#" class="social-btn">Instagram</a>
+                    <a href="#" class="social-btn">Twitter</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024 Moda Elegante. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('nav');
+            nav.classList.toggle('active');
+        }
+
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('.nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav').classList.remove('active');
+            });
+        });
+
+        // Cerrar menú al hacer clic fuera
+        document.addEventListener('click', (e) => {
+            const nav = document.getElementById('nav');
+            const toggle = document.querySelector('.menu-toggle');
+            if (!nav.contains(e.target) && !toggle.contains(e.target)) {
+                nav.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
